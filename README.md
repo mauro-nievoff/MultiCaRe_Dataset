@@ -31,14 +31,15 @@ The [`multiversity`](https://github.com/mauro-nievoff/multiversity) Python libra
 pip install git+https://github.com/mauro-nievoff/multiversity
 ```
 
-> Until version 2.1.5 is on PyPI, please install from GitHub as above: `pip install multiversity` currently gives 2.0.8, which cannot download the dataset from Zenodo (Zenodo no longer serves the whole record as one archive).
+> Please install from GitHub as above until the latest version is on PyPI: `pip install multiversity` currently gives 2.0.8, which cannot download the dataset from Zenodo (Zenodo no longer serves the whole record as one archive).
 
 ### Basic Usage
 
 ```python
 from multiversity.multicare_dataset import MedicalDatasetCreator
 
-# Load the dataset (downloads from Zenodo, takes 5–10 min)
+# Load the dataset: the first run downloads the data files from Zenodo (about 0.5 GB).
+# Images are fetched when you create a subset, only those it needs (images='all' downloads all of them, about 10 GB).
 mdc = MedicalDatasetCreator(directory='medical_datasets')
 
 # Define filters
