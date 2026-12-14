@@ -83,6 +83,14 @@ This will render a sample case with its clinical narrative, image, image labels,
 
 ---
 
+## 🗺️ What's Next
+
+- **MultiCaRe-RAG** (v4): precomputed embeddings for semantic search and retrieval-augmented generation over the cases, captions and images.
+- **MultiCaRe-GraphRAG** (v5): an ontology-backed knowledge graph of clinical case reports, with GraphRAG recipes.
+- **MultiCaRe-Bench:** a benchmark for retrieval, extraction and question answering over clinical case reports.
+
+---
+
 ## 💡 Useful Resources
 
 1. 📄 [Data Article (MDPI Data)](https://doi.org/10.3390/data10080123) — Full description of the dataset
