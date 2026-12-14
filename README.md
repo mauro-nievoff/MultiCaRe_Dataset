@@ -4,11 +4,12 @@ The [MultiCaRe dataset](https://doi.org/10.5281/zenodo.10079369) is an open-sour
 
 ## 📊 Key Facts
 
-- **98,000+** de-identified clinical cases from **72,000+** PubMed Central case reports
-- **139,000+** medical images across multiple specialties
+- **131,000+** de-identified clinical cases from **100,000+** PubMed Central case reports
+- **221,000+** medical images across multiple specialties
 - Covers diverse domains including **oncology, cardiology, pathology, surgery**, and more
 - Image taxonomy with **140+ classes** organized in a hierarchical structure with logical constraints (mutual exclusivity, subsumption, etc.)
-- Fully open-source under **CC0 license**
+- Open data: the dataset as a whole is **CC BY-NC-SA 4.0**; individual articles and images may have less restrictive licenses (CC BY, CC BY-NC, CC0), recorded per item. The code in this repository is **CC0** (see [LICENSE](LICENSE)).
+- **Version 3.1 (December 2026)** adds 24,457 articles, 32,747 clinical cases and 82,531 images from case reports published in 2026
 
 ---
 
@@ -111,12 +112,14 @@ An Open-Source Clinical Case Dataset for Medical Image Classification and Multim
 Data, 10(8), 123. https://doi.org/10.3390/data10080123
 ```
 
-**Dataset (Zenodo v3):**
+**Dataset (Zenodo v3.1):**
 ```bibtex
-Nievas Offidani, M. (2025). MultiCaRe: An open-source clinical case dataset for medical image
-classification and multimodal AI applications (version 3) [Data set].
+Nievas Offidani, M. (2026). MultiCaRe: An open-source clinical case dataset for medical image
+classification and multimodal AI applications (version 3.1) [Data set].
 Zenodo. https://doi.org/10.5281/zenodo.10079369
 ```
+
+The DOI above always resolves to the latest version; each version also has its own DOI on its Zenodo page.
 
 ---
 
