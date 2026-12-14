@@ -28,8 +28,10 @@ The [`multiversity`](https://github.com/mauro-nievoff/multiversity) Python libra
 ### Installation
 
 ```bash
-pip install multiversity
+pip install git+https://github.com/mauro-nievoff/multiversity
 ```
+
+> Until version 2.1.5 is on PyPI, please install from GitHub as above: `pip install multiversity` currently gives 2.0.8, which cannot download the dataset from Zenodo (Zenodo no longer serves the whole record as one archive).
 
 ### Basic Usage
 
@@ -78,6 +80,14 @@ This will render a sample case with its clinical narrative, image, image labels,
 | `Demos/` | Example notebooks for creating subsets and classification datasets |
 | `MultiCaReClassifier/` | Classification model trained on MultiCaRe |
 | `MultiCaRe_Taxonomy/` | The full image taxonomy (140+ classes) |
+
+---
+
+## 🗺️ What's Next
+
+- **MultiCaRe-RAG** (v4): precomputed embeddings for semantic search and retrieval-augmented generation over the cases, captions and images.
+- **MultiCaRe-GraphRAG** (v5): an ontology-backed knowledge graph of clinical case reports, with GraphRAG recipes.
+- **MultiCaRe-Bench:** a benchmark for retrieval, extraction and question answering over clinical case reports.
 
 ---
 
