@@ -38,7 +38,8 @@ pip install git+https://github.com/mauro-nievoff/multiversity
 ```python
 from multiversity.multicare_dataset import MedicalDatasetCreator
 
-# Load the dataset (downloads from Zenodo, takes 5–10 min)
+# Load the dataset: the first run downloads the data files from Zenodo (about 0.5 GB).
+# Images are fetched when you create a subset, only those it needs (images='all' downloads all of them, about 10 GB).
 mdc = MedicalDatasetCreator(directory='medical_datasets')
 
 # Define filters
