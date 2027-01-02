@@ -4,12 +4,14 @@ The [MultiCaRe dataset](https://doi.org/10.5281/zenodo.10079369) is an open-sour
 
 ## 📊 Key Facts
 
-- **421,000+** de-identified clinical cases from **325,000+** PubMed Central case reports
-- **892,000+** medical images across multiple specialties
+- **417,000+** de-identified clinical cases from **322,000+** PubMed Central case reports
+- **1,050,000+** medical images across multiple specialties
 - Covers diverse domains including **oncology, cardiology, pathology, surgery**, and more
 - Image taxonomy with **140+ classes** organized in a hierarchical structure with logical constraints (mutual exclusivity, subsumption, etc.)
 - Open data: the dataset as a whole is **CC BY-NC-SA 4.0**; individual articles and images may have less restrictive licenses (CC BY, CC BY-NC, CC0), recorded per item. The code in this repository is **CC0** (see [LICENSE](LICENSE)).
-- **Version 3.2 (December 2026)** adds 225,363 articles, 290,231 clinical cases and 670,234 images from case reports published in 2005–2025 that earlier versions had missed (version 3.1 added the case reports of 2026)
+- **Version 4.0 (January 2027)** adds 4,153 case reports, 5,420 clinical cases and 14,930 images: recent 2026 case reports, and case reports of 2017–2025 that an old limit of 10,000 PubMed results per day had missed
+- **Version 3.3 (December 2026)** passed 1 million images (1,035,175): longer case texts where the case continues under other headings, 150,336 images from figures that earlier versions had lost, and articles about groups of patients, animals or no patient left out (their images kept only when they show patients)
+- **Version 3.2 (December 2026)** added 225,363 articles, 290,231 clinical cases and 670,234 images from case reports published in 2005–2025 that earlier versions had missed
 
 ---
 
@@ -39,7 +41,7 @@ pip install git+https://github.com/mauro-nievoff/multiversity
 from multiversity.multicare_dataset import MedicalDatasetCreator
 
 # Load the dataset: the first run downloads the data files from Zenodo (about 1.7 GB).
-# Images are fetched when you create a subset, only those it needs (images='all' downloads all of them, about 25 GB).
+# Images are fetched when you create a subset, only those it needs (images='all' downloads all of them, about 27 GB).
 mdc = MedicalDatasetCreator(directory='medical_datasets')
 
 # Define filters
@@ -115,10 +117,10 @@ An Open-Source Clinical Case Dataset for Medical Image Classification and Multim
 Data, 10(8), 123. https://doi.org/10.3390/data10080123
 ```
 
-**Dataset (Zenodo v3.2):**
+**Dataset (Zenodo v4.0):**
 ```bibtex
-Nievas Offidani, M. (2026). MultiCaRe: An open-source clinical case dataset for medical image
-classification and multimodal AI applications (version 3.2) [Data set].
+Nievas Offidani, M. (2027). MultiCaRe: An open-source clinical case dataset for medical image
+classification and multimodal AI applications (version 4.0) [Data set].
 Zenodo. https://doi.org/10.5281/zenodo.10079369
 ```
 
